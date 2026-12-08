@@ -32,6 +32,12 @@ public class PlayerMovement : MonoBehaviour
     private Collider2D playerCollider;
     private Vector2 move;
     private CharacterAnimation2D anim;
+    private Animator childAnimator;
+    private SpriteRenderer childSprite;
+    private bool childAnimParamsChecked;
+    private bool hasChildIsWalking;
+    private bool hasChildIsMoving;
+    private bool hasChildSpeed;
     private bool warnedMissingCamera;
     private float groundY;
     private int facingSign = 1;
@@ -57,6 +63,14 @@ public class PlayerMovement : MonoBehaviour
     {
         if (cam == null) cam = Camera.main;
         anim = GetComponentInChildren<CharacterAnimation2D>();
+        childAnimator = GetComponentInChildren<Animator>();
+        SpriteRenderer[] childRenderers = GetComponentsInChildren<SpriteRenderer>(true);
+        for (int i = 0; i < childRenderers.Length; i++)
+        {
+            if (weaponVisual != null && childRenderers[i].transform == weaponVisual) continue;
+            childSprite = childRenderers[i];
+            break;
+        }
         playerCollider = GetComponent<Collider2D>();
         currentStamina = maxStamina;
         if (weaponVisual != null) weaponBaseLocalPos = weaponVisual.localPosition;
@@ -130,6 +144,31 @@ public class PlayerMovement : MonoBehaviour
             anim.SetMoveSpeed(move.magnitude * activeSpeed);
             anim.SetRunning(isDashing);
             anim.SetJumpOffset(currentJumpOffset);
+        }
+        else if (childAnimator != null)
+        {
+            if (!childAnimParamsChecked && childAnimator.isInitialized)
+            {
+                childAnimParamsChecked = true;
+                foreach (AnimatorControllerParameter p in childAnimator.parameters)
+                {
+                    if (p.name == "isWalking") hasChildIsWalking = true;
+                    else if (p.name == "IsMoving") hasChildIsMoving = true;
+                    else if (p.name == "Speed") hasChildSpeed = true;
+                }
+            }
+
+            float activeSpeed = speed * slowMultiplier * (isDashing ? dashMultiplier : 1f);
+            float moveSpeed = move.magnitude * activeSpeed;
+            bool isMovingNow = move.sqrMagnitude > 0.01f;
+            if (hasChildIsWalking) childAnimator.SetBool("isWalking", isMovingNow);
+            if (hasChildIsMoving) childAnimator.SetBool("IsMoving", isMovingNow);
+            if (hasChildSpeed) childAnimator.SetFloat("Speed", moveSpeed);
+
+            if (childSprite != null && sideViewFacing)
+            {
+                childSprite.flipX = facingSign < 0;
+            }
         }
 
         if (!isJumping && move.sqrMagnitude > 0.05f)

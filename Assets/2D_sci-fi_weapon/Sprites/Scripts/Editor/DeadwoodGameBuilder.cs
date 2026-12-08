@@ -18,18 +18,18 @@ public static class DeadwoodGameBuilder
     private const string LobbyScenePath = "Assets/Chapter_Lobby.unity";
     private const string ClassroomScenePath = "Assets/Chapter3_Classroom.unity";
 
-    private const string TsareenaSpritePath = "Assets/2D_sci-fi_weapon/Sprites/tsareena.png";
-    private const string TsareenaPortraitPath = "Assets/Sprites/tsareena_portrait.png";
-    private const string JunePortraitPath = "Assets/Sprites/june_portrait.png";
-    private const string MaddyPortraitPath = "Assets/Sprites/maddy_portrait.png";
-    private const string MaddyGhoulPortraitPath = "Assets/Sprites/maddy_ghoul_portrait.png";
+    private const string TsareenaSpritePath = "Assets/Sprites/Characters/tsareena.png";
+    private const string TsareenaPortraitPath = "Assets/Sprites/Characters/tsareena_portrait.png";
+    private const string JunePortraitPath = "Assets/Sprites/Characters/june_portrait.png";
+    private const string MaddyPortraitPath = "Assets/Sprites/Characters/maddy_portrait.png";
+    private const string MaddyGhoulPortraitPath = "Assets/Sprites/Characters/maddy_ghoul_portrait.png";
 
-    private const string JuneSpritePath = "Assets/Sprites/prof_june.png";
-    private const string MaddySpritePath = "Assets/Sprites/maddy.png";
-    private const string MaddyGhoulSpritePath = "Assets/Sprites/maddy_ghoul.png";
-    private const string ZombieTeacherPath = "Assets/Sprites/zombie_teacher.png";
-    private const string ZombieGirlPath = "Assets/Sprites/zombie_girl.png";
-    private const string ZombieBoyPath = "Assets/Sprites/zombie_boy.png";
+    private const string JuneSpritePath = "Assets/Sprites/Characters/prof_june.png";
+    private const string MaddySpritePath = "Assets/Sprites/Characters/maddy.png";
+    private const string MaddyGhoulSpritePath = "Assets/Sprites/Characters/maddy_ghoul.png";
+    private const string ZombieTeacherPath = "Assets/Sprites/Characters/zombie_teacher.png";
+    private const string ZombieGirlPath = "Assets/Sprites/Characters/zombie_girl.png";
+    private const string ZombieBoyPath = "Assets/Sprites/Characters/zombie_boy.png";
     private const string LobbyBgPath = "Assets/Sprites/lobby_bg.jpg";
     private const string ClassroomBgPath = "Assets/Sprites/classroom_bg.jpg";
 

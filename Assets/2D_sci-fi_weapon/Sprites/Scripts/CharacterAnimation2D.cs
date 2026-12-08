@@ -69,8 +69,10 @@ public class CharacterAnimation2D : MonoBehaviour
     private int aiStateValue;
     private int currentFacingSign = 1;
 
+    private bool paramsCached;
     private bool hasParamSpeed;
     private bool hasParamIsMoving;
+    private bool hasParamIsWalking;
     private bool hasParamIsRunning;
     private bool hasParamIsGrounded;
     private bool hasParamIsReloading;
@@ -86,6 +88,7 @@ public class CharacterAnimation2D : MonoBehaviour
 
     private static readonly int SpeedHash = Animator.StringToHash("Speed");
     private static readonly int IsMovingHash = Animator.StringToHash("IsMoving");
+    private static readonly int IsWalkingHash = Animator.StringToHash("isWalking");
     private static readonly int IsRunningHash = Animator.StringToHash("IsRunning");
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
     private static readonly int IsReloadingHash = Animator.StringToHash("IsReloading");
@@ -123,6 +126,14 @@ public class CharacterAnimation2D : MonoBehaviour
         }
 
         CacheAnimatorParameters();
+    }
+
+    void Start()
+    {
+        if (!paramsCached)
+        {
+            CacheAnimatorParameters();
+        }
     }
 
     public void SetMoveSpeed(float speed)
@@ -237,7 +248,7 @@ public class CharacterAnimation2D : MonoBehaviour
         Vector2 vel = parentRb != null ? parentRb.linearVelocity : Vector2.zero;
         float rawSpeed = manualSpeed >= 0f ? manualSpeed : vel.magnitude;
         smoothedSpeed = Mathf.Lerp(smoothedSpeed, rawSpeed, 1f - Mathf.Exp(-10f * dt));
-        bool isMoving = smoothedSpeed > 0.08f && !isDead;
+        bool isMoving = rawSpeed > 0.08f && !isDead;
         bool runningNow = isMoving && (isRunning || smoothedSpeed >= runSpeedThreshold);
 
         Update3DFacingAndAnimator(vel, smoothedSpeed, isMoving, runningNow, dt);
@@ -370,8 +381,10 @@ public class CharacterAnimation2D : MonoBehaviour
     {
         if (animator != null)
         {
+            if (!paramsCached) CacheAnimatorParameters();
             if (hasParamSpeed) animator.SetFloat(SpeedHash, speed);
             if (hasParamIsMoving) animator.SetBool(IsMovingHash, isMoving);
+            if (hasParamIsWalking) animator.SetBool(IsWalkingHash, isMoving);
             if (hasParamIsRunning) animator.SetBool(IsRunningHash, runningNow);
             if (hasParamIsGrounded) animator.SetBool(IsGroundedHash, isGrounded);
             if (hasParamIsReloading) animator.SetBool(IsReloadingHash, isReloading);
@@ -534,12 +547,33 @@ public class CharacterAnimation2D : MonoBehaviour
 
     private void CacheAnimatorParameters()
     {
-        if (animator == null) return;
+        if (animator == null)
+        {
+            animator = externalAnimator != null ? externalAnimator : GetComponentInChildren<Animator>();
+        }
+        if (animator == null || !animator.isInitialized) return;
+
+        hasParamSpeed = false;
+        hasParamIsMoving = false;
+        hasParamIsWalking = false;
+        hasParamIsRunning = false;
+        hasParamIsGrounded = false;
+        hasParamIsReloading = false;
+        hasParamIsDead = false;
+        hasParamAttack = false;
+        hasParamShoot = false;
+        hasParamJump = false;
+        hasParamReload = false;
+        hasParamHit = false;
+        hasParamDeath = false;
+        hasParamEnraged = false;
+        hasParamState = false;
 
         foreach (AnimatorControllerParameter param in animator.parameters)
         {
             if (param.nameHash == SpeedHash) hasParamSpeed = true;
             else if (param.nameHash == IsMovingHash) hasParamIsMoving = true;
+            else if (param.nameHash == IsWalkingHash) hasParamIsWalking = true;
             else if (param.nameHash == IsRunningHash) hasParamIsRunning = true;
             else if (param.nameHash == IsGroundedHash) hasParamIsGrounded = true;
             else if (param.nameHash == IsReloadingHash) hasParamIsReloading = true;
@@ -553,5 +587,7 @@ public class CharacterAnimation2D : MonoBehaviour
             else if (param.nameHash == EnragedHash) hasParamEnraged = true;
             else if (param.nameHash == StateHash) hasParamState = true;
         }
+
+        paramsCached = animator.parameterCount > 0;
     }
 }
