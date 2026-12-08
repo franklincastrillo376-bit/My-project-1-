@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf3d6d14261719d48b4d8bd8b8751995, type: 3}
+  m_Name: Ch2_June_Pre
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - speaker: 
+    text: '[The lobby lights flicker. June stands under the dead chandelier, smiling, and slowly steps forward.]'
+  - speaker: JUNE
+    text: Tsareena. Always such a late arrival. Come closer, dear. We don't want to be rude.
+  - speaker: TSAREENA
+    text: Stay back. I don't remember you, but I don't like the way you're looking at me.
+  - speaker: JUNE
+    text: You never did. That's why you were always so much fun to correct.
+  - speaker: TSAREENA
+    text: What did you do to me?
+  - speaker: JUNE
+    text: Nothing you didn't owe me. Grades aren't free, you know. Neither is silence. Everyone in this building learned that eventually.
+  - speaker: TSAREENA
+    text: '[gripping her weapon] Every word you say makes me want to be sick.'
+  - speaker: JUNE
+    text: And yet you're still listening. Class is in session, dear.

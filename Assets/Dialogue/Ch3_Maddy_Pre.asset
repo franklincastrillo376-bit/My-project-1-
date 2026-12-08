@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf3d6d14261719d48b4d8bd8b8751995, type: 3}
+  m_Name: Ch3_Maddy_Pre
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - speaker: 
+    text: '[Maddy''s ghoul rises behind the teacher''s desk, arms crossed, tapping a clipboard.]'
+  - speaker: MADDY
+    text: You're late. And you're sitting in the wrong seat. That's my seating chart.
+  - speaker: TSAREENA
+    text: This was my desk. These were my things.
+  - speaker: MADDY
+    text: Everything in this room was supposed to follow my rules. Everyone listened to me. Except you.
+  - speaker: TSAREENA
+    text: Who are you?
+  - speaker: MADDY
+    text: Your class representative. The one you humiliated when I asked for one tiny favor. One! And you said no, like you were better than me.
+  - speaker: TSAREENA
+    text: Whatever I said, it can't be worth what you've become.
+  - speaker: MADDY
+    text: It was worth everything to me. You can't just say no to me, Tsareena!
