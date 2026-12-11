@@ -1,0 +1,2563 @@
+fileFormatVersion: 2
+guid: 46f55bd08b51b4f42bdd2610d9e8a569
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1324911623021257196
+    second: SummerAnim_0
+  - first:
+      213: 7244585657356104051
+    second: SummerAnim_1
+  - first:
+      213: -5416899095580266542
+    second: SummerAnim_2
+  - first:
+      213: 9100507790902708067
+    second: SummerAnim_3
+  - first:
+      213: -1923494919834511457
+    second: SummerAnim_4
+  - first:
+      213: -1297730663810388789
+    second: SummerAnim_5
+  - first:
+      213: 5454829841317241797
+    second: SummerAnim_6
+  - first:
+      213: -4344546071385298576
+    second: SummerAnim_7
+  - first:
+      213: 7434127280489034444
+    second: SummerAnim_8
+  - first:
+      213: -2595593300261751315
+    second: SummerAnim_9
+  - first:
+      213: -8441606637588756220
+    second: SummerAnim_10
+  - first:
+      213: -134318351940186500
+    second: SummerAnim_11
+  - first:
+      213: -7985565860808599751
+    second: SummerAnim_12
+  - first:
+      213: 5111074326934148614
+    second: SummerAnim_13
+  - first:
+      213: -6637656411139731594
+    second: SummerAnim_14
+  - first:
+      213: 6582514353538151480
+    second: SummerAnim_15
+  - first:
+      213: -8055151247480509262
+    second: SummerAnim_16
+  - first:
+      213: -5357781373052490721
+    second: SummerAnim_17
+  - first:
+      213: 4257481473468342579
+    second: SummerAnim_18
+  - first:
+      213: 2418416393765539700
+    second: SummerAnim_19
+  - first:
+      213: 2044994788536476347
+    second: SummerAnim_20
+  - first:
+      213: -8355422715631557365
+    second: SummerAnim_21
+  - first:
+      213: 8245029330355050298
+    second: SummerAnim_22
+  - first:
+      213: 8337028566993153396
+    second: SummerAnim_23
+  - first:
+      213: 8442400569156447413
+    second: SummerAnim_24
+  - first:
+      213: 4135990569749872459
+    second: SummerAnim_25
+  - first:
+      213: 551996512354014735
+    second: SummerAnim_26
+  - first:
+      213: 3564616898509705000
+    second: SummerAnim_27
+  - first:
+      213: 1347102048741649499
+    second: SummerAnim_28
+  - first:
+      213: 5424180272477105708
+    second: SummerAnim_29
+  - first:
+      213: 6147842178123196799
+    second: SummerAnim_30
+  - first:
+      213: -181638815555465391
+    second: SummerAnim_31
+  - first:
+      213: -6000983061397417823
+    second: SummerAnim_32
+  - first:
+      213: 3427638430778320806
+    second: SummerAnim_33
+  - first:
+      213: 1823845743319808286
+    second: SummerAnim_34
+  - first:
+      213: 3513213559044220374
+    second: SummerAnim_35
+  - first:
+      213: 4817480154870850902
+    second: SummerAnim_36
+  - first:
+      213: 4868214729800404846
+    second: SummerAnim_37
+  - first:
+      213: 407780224160016134
+    second: SummerAnim_38
+  - first:
+      213: 1346989480506695599
+    second: SummerAnim_39
+  - first:
+      213: -355803743908491502
+    second: SummerAnim_40
+  - first:
+      213: -1193630494545048597
+    second: SummerAnim_41
+  - first:
+      213: 9124599915139124973
+    second: SummerAnim_42
+  - first:
+      213: -5006174312516254098
+    second: SummerAnim_43
+  - first:
+      213: -4084226203055514203
+    second: SummerAnim_44
+  - first:
+      213: 340935328460435938
+    second: SummerAnim_45
+  - first:
+      213: -3444551604411608506
+    second: SummerAnim_46
+  - first:
+      213: -7498279313889095119
+    second: SummerAnim_47
+  - first:
+      213: 6740327405791449254
+    second: SummerAnim_48
+  - first:
+      213: 5641370871753478014
+    second: SummerAnim_49
+  - first:
+      213: 9130156705076960334
+    second: SummerAnim_50
+  - first:
+      213: 6342069569979345784
+    second: SummerAnim_51
+  - first:
+      213: 3722871018947519054
+    second: SummerAnim_52
+  - first:
+      213: 23377719479341973
+    second: SummerAnim_53
+  - first:
+      213: -8865826713954634310
+    second: SummerAnim_54
+  - first:
+      213: 1947217019186105053
+    second: SummerAnim_55
+  - first:
+      213: 528896758404962398
+    second: SummerAnim_56
+  - first:
+      213: -3367746379601365817
+    second: SummerAnim_57
+  - first:
+      213: 565977012415987550
+    second: SummerAnim_58
+  - first:
+      213: 5109663967022086911
+    second: SummerAnim_59
+  - first:
+      213: 8441172742106550397
+    second: SummerAnim_60
+  - first:
+      213: -4725310833439709750
+    second: SummerAnim_61
+  - first:
+      213: 5249791109644469673
+    second: SummerAnim_62
+  - first:
+      213: 630423059520274781
+    second: SummerAnim_63
+  - first:
+      213: -3679864260848283969
+    second: SummerAnim_64
+  - first:
+      213: -4763168228224443791
+    second: SummerAnim_65
+  - first:
+      213: 2994185818037480428
+    second: SummerAnim_66
+  - first:
+      213: -4421280087980225393
+    second: SummerAnim_67
+  - first:
+      213: 5551052393820931389
+    second: SummerAnim_68
+  - first:
+      213: 8005976174254832373
+    second: SummerAnim_69
+  - first:
+      213: -6677144722916177940
+    second: SummerAnim_70
+  - first:
+      213: -5879652859486234655
+    second: SummerAnim_71
+  - first:
+      213: 3246446519299800149
+    second: SummerAnim_72
+  - first:
+      213: 7028802454782042292
+    second: SummerAnim_73
+  - first:
+      213: 226818058454101822
+    second: SummerAnim_74
+  - first:
+      213: -5553373339523026464
+    second: SummerAnim_75
+  - first:
+      213: 2226356570463816275
+    second: SummerAnim_76
+  - first:
+      213: -3595405436917817359
+    second: SummerAnim_77
+  - first:
+      213: -4973758306452272741
+    second: SummerAnim_78
+  - first:
+      213: -3214032294900441426
+    second: SummerAnim_79
+  - first:
+      213: 2473307516919674971
+    second: SummerAnim_80
+  - first:
+      213: -9143071542613027654
+    second: SummerAnim_81
+  - first:
+      213: 1500536227204135174
+    second: SummerAnim_82
+  - first:
+      213: 1681541394285406217
+    second: SummerAnim_83
+  - first:
+      213: -5137003736424562000
+    second: SummerAnim_84
+  - first:
+      213: 4598385036503278234
+    second: SummerAnim_85
+  - first:
+      213: -8241950495150445633
+    second: SummerAnim_86
+  - first:
+      213: 4111898545439856603
+    second: SummerAnim_87
+  - first:
+      213: -8628285026200769809
+    second: SummerAnim_88
+  - first:
+      213: 8046266611339780033
+    second: SummerAnim_89
+  - first:
+      213: -1429103742670898062
+    second: SummerAnim_90
+  - first:
+      213: -2271708056083243814
+    second: SummerAnim_91
+  - first:
+      213: 7389884436768566471
+    second: SummerAnim_92
+  - first:
+      213: -6521091655112185220
+    second: SummerAnim_93
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SummerAnim_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 642
+        width: 302
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1e7f8f918036210800000000000000
+      internalID: 1324911623021257196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1189
+        width: 41
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b99b9540f98460800000000000000
+      internalID: 7244585657356104051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 597
+        width: 332
+        height: 736
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfadc7f8fe43d4b0800000000000000
+      internalID: -5416899095580266542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_3
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1264
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3674e688e9f7b4e70800000000000000
+      internalID: 9100507790902708067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_4
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 665
+        width: 278
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97deffbf8f5e45e0800000000000000
+      internalID: -1923494919834511457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_5
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 720
+        width: 269
+        height: 604
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc237146d88dfde0800000000000000
+      internalID: -1297730663810388789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_6
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1214
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c32ae9f6d273bb40800000000000000
+      internalID: 5454829841317241797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_7
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1244
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079a2c0dd5215b3c0800000000000000
+      internalID: -4344546071385298576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_8
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1211
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2f698bf535b2760800000000000000
+      internalID: 7434127280489034444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_9
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 1227
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5b38c35a99afbd0800000000000000
+      internalID: -2595593300261751315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1193
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40941f81d7369da80800000000000000
+      internalID: -8441606637588756220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1195
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e0ac9ab2ec22ef0800000000000000
+      internalID: -134318351940186500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_12
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 1179
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9375400b8229d2190800000000000000
+      internalID: -7985565860808599751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_13
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606578d450f2ee640800000000000000
+      internalID: 5111074326934148614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_14
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 1183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f0ce079ae42e3a0800000000000000
+      internalID: -6637656411139731594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_15
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1111
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8343d8bcde9c95b50800000000000000
+      internalID: 6582514353538151480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_16
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1124
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc21e15e9a563090800000000000000
+      internalID: -8055151247480509262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c600b5a3655a5b0800000000000000
+      internalID: -5357781373052490721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_18
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 1125
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33123efc7dc951b30800000000000000
+      internalID: 4257481473468342579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_19
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 1055
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f406595e0ff8120800000000000000
+      internalID: 2418416393765539700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_20
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 1043
+        width: 26
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2ed32ece7416c10800000000000000
+      internalID: 2044994788536476347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_21
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1079
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b052d8e1f439b0c80800000000000000
+      internalID: -8355422715631557365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_22
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1069
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a375d7eed7a3c6270800000000000000
+      internalID: 8245029330355050298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_23
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1081
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d29e96f4313b370800000000000000
+      internalID: 8337028566993153396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_24
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 1067
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc2020869e692570800000000000000
+      internalID: 8442400569156447413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_25
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1047
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f7e40828df56930800000000000000
+      internalID: 4135990569749872459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_26
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 1056
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f069d1447e519a700800000000000000
+      internalID: 551996512354014735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_27
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1049
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f860cde20187130800000000000000
+      internalID: 3564616898509705000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_28
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1039
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c62731d2ed1b210800000000000000
+      internalID: 1347102048741649499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_29
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1001
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2eeda2283f864b40800000000000000
+      internalID: 5424180272477105708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_30
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 999
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79623a63e5815550800000000000000
+      internalID: 6147842178123196799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_31
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 1003
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fc469a570ba7df0800000000000000
+      internalID: -181638815555465391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_32
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 1002
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0554243b938bca0800000000000000
+      internalID: -6000983061397417823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_33
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 982
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7e40d0efa619f20800000000000000
+      internalID: 3427638430778320806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_34
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 985
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e197fa75a0a9f4910800000000000000
+      internalID: 1823845743319808286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_35
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 985
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5aaee3e1171c030800000000000000
+      internalID: 3513213559044220374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_36
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 905
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655229f3da02bd240800000000000000
+      internalID: 4817480154870850902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_37
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 910
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fc31cf08f5f8340800000000000000
+      internalID: 4868214729800404846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_38
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 870
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607ac7f04f9b8a500800000000000000
+      internalID: 407780224160016134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_39
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 792
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf1acdbbc771b210800000000000000
+      internalID: 1346989480506695599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_40
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 698
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f849a416eef0bf0800000000000000
+      internalID: -355803743908491502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_41
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 706
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb819ba36f5f6fe0800000000000000
+      internalID: -1193630494545048597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_42
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 597
+        width: 72
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee4d63574711ae70800000000000000
+      internalID: 9124599915139124973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_43
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 706
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6688c29cfe768ab0800000000000000
+      internalID: -5006174312516254098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_44
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 704
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad988058e9e157c0800000000000000
+      internalID: -4084226203055514203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_45
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 673
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1f348ffde3bb400800000000000000
+      internalID: 340935328460435938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_46
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 673
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6425b88d09e7230d0800000000000000
+      internalID: -3444551604411608506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_47
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 673
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1321bfc01b2c0f790800000000000000
+      internalID: -7498279313889095119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_48
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 625
+        width: 86
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0970450147a8d50800000000000000
+      internalID: 6740327405791449254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_49
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 675
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f0a192bec2a4e40800000000000000
+      internalID: 5641370871753478014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_50
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 668
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c53cd4625d4be70800000000000000
+      internalID: 9130156705076960334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_51
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 665
+        width: 66
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bee631cae830850800000000000000
+      internalID: 6342069569979345784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_52
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 663
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42a6f4977b4aa330800000000000000
+      internalID: 3722871018947519054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_53
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 673
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593993979ed035000800000000000000
+      internalID: 23377719479341973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_54
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 611
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab5b09aa39146f480800000000000000
+      internalID: -8865826713954634310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_55
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 678
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddace29ef87e50b10800000000000000
+      internalID: 1947217019186105053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_56
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 653
+        width: 92
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58559facc4075700800000000000000
+      internalID: 528896758404962398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_57
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 644
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4b046c28c5341d0800000000000000
+      internalID: -3367746379601365817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 336
+        height: 630
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f77181811cad700800000000000000
+      internalID: 565977012415987550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_59
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 647
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaf6fb4e4c29e640800000000000000
+      internalID: 5109663967022086911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_60
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 641
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7098fcb2e1152570800000000000000
+      internalID: 8441172742106550397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_61
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 639
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5658f25d25c6eb0800000000000000
+      internalID: -4725310833439709750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_62
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 21
+        width: 294
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5cc5b13310bd840800000000000000
+      internalID: 5249791109644469673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_63
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 31
+        width: 275
+        height: 642
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51cbe8be66bfb800800000000000000
+      internalID: 630423059520274781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_64
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 657
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe8b7693fe7eecc0800000000000000
+      internalID: -3679864260848283969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_65
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 513
+        width: 21
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a51479bb3d5edb0800000000000000
+      internalID: -4763168228224443791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_66
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 18
+        width: 282
+        height: 635
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebe2ab332c7d8920800000000000000
+      internalID: 2994185818037480428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_67
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 507
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8c4e675f2574a2c0800000000000000
+      internalID: -4421280087980225393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_68
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 455
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35474fcdbc490d40800000000000000
+      internalID: 5551052393820931389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_69
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 417
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa33bab9e0fa1f60800000000000000
+      internalID: 8005976174254832373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_70
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 412
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce705b460440653a0800000000000000
+      internalID: -6677144722916177940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_71
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 400
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e796b340e6476ea0800000000000000
+      internalID: -5879652859486234655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_72
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 421
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cfa2da8e1bd0d20800000000000000
+      internalID: 3246446519299800149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_73
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 393
+        width: 20
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b06da9a7925b8160800000000000000
+      internalID: 7028802454782042292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_74
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 378
+        width: 18
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fecca82d1d52300800000000000000
+      internalID: 226818058454101822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_75
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 411
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1fa98ee547ee2b0800000000000000
+      internalID: -5553373339523026464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_76
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 407
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a4add418b95ee10800000000000000
+      internalID: 2226356570463816275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_77
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 407
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff510dedcd8a1ec0800000000000000
+      internalID: -3595405436917817359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_78
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 394
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9983412c29a9fab0800000000000000
+      internalID: -4973758306452272741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_79
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 382
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae53dd08a67563d0800000000000000
+      internalID: -3214032294900441426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_80
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 397
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58fc4e1514f25220800000000000000
+      internalID: 2473307516919674971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_81
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 366
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab45192cfd84d1180800000000000000
+      internalID: -9143071542613027654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_82
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 377
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6097b1b9fb9f2d410800000000000000
+      internalID: 1500536227204135174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_83
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 368
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9082f792df8065710800000000000000
+      internalID: 1681541394285406217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_84
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 360
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b24f889152b5b8b0800000000000000
+      internalID: -5137003736424562000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_85
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 357
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92ef31d3deb0df30800000000000000
+      internalID: 4598385036503278234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_86
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 314
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe33041b5be9d80800000000000000
+      internalID: -8241950495150445633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_87
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 312
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd75369f0f5601930800000000000000
+      internalID: 4111898545439856603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_88
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 247
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea2b78bb7c224880800000000000000
+      internalID: -8628285026200769809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_89
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 250
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cf5ef02ad41aaf60800000000000000
+      internalID: 8046266611339780033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_90
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 226
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c7beeb7bdca2ce0800000000000000
+      internalID: -1429103742670898062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_91
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 177
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adcd3cb1f854970e0800000000000000
+      internalID: -2271708056083243814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_92
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 0
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc27c0fdb42e8660800000000000000
+      internalID: 7389884436768566471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SummerAnim_93
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a264d90bd6085a0800000000000000
+      internalID: -6521091655112185220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SummerAnim_0: 1324911623021257196
+      SummerAnim_1: 7244585657356104051
+      SummerAnim_10: -8441606637588756220
+      SummerAnim_11: -134318351940186500
+      SummerAnim_12: -7985565860808599751
+      SummerAnim_13: 5111074326934148614
+      SummerAnim_14: -6637656411139731594
+      SummerAnim_15: 6582514353538151480
+      SummerAnim_16: -8055151247480509262
+      SummerAnim_17: -5357781373052490721
+      SummerAnim_18: 4257481473468342579
+      SummerAnim_19: 2418416393765539700
+      SummerAnim_2: -5416899095580266542
+      SummerAnim_20: 2044994788536476347
+      SummerAnim_21: -8355422715631557365
+      SummerAnim_22: 8245029330355050298
+      SummerAnim_23: 8337028566993153396
+      SummerAnim_24: 8442400569156447413
+      SummerAnim_25: 4135990569749872459
+      SummerAnim_26: 551996512354014735
+      SummerAnim_27: 3564616898509705000
+      SummerAnim_28: 1347102048741649499
+      SummerAnim_29: 5424180272477105708
+      SummerAnim_3: 9100507790902708067
+      SummerAnim_30: 6147842178123196799
+      SummerAnim_31: -181638815555465391
+      SummerAnim_32: -6000983061397417823
+      SummerAnim_33: 3427638430778320806
+      SummerAnim_34: 1823845743319808286
+      SummerAnim_35: 3513213559044220374
+      SummerAnim_36: 4817480154870850902
+      SummerAnim_37: 4868214729800404846
+      SummerAnim_38: 407780224160016134
+      SummerAnim_39: 1346989480506695599
+      SummerAnim_4: -1923494919834511457
+      SummerAnim_40: -355803743908491502
+      SummerAnim_41: -1193630494545048597
+      SummerAnim_42: 9124599915139124973
+      SummerAnim_43: -5006174312516254098
+      SummerAnim_44: -4084226203055514203
+      SummerAnim_45: 340935328460435938
+      SummerAnim_46: -3444551604411608506
+      SummerAnim_47: -7498279313889095119
+      SummerAnim_48: 6740327405791449254
+      SummerAnim_49: 5641370871753478014
+      SummerAnim_5: -1297730663810388789
+      SummerAnim_50: 9130156705076960334
+      SummerAnim_51: 6342069569979345784
+      SummerAnim_52: 3722871018947519054
+      SummerAnim_53: 23377719479341973
+      SummerAnim_54: -8865826713954634310
+      SummerAnim_55: 1947217019186105053
+      SummerAnim_56: 528896758404962398
+      SummerAnim_57: -3367746379601365817
+      SummerAnim_58: 565977012415987550
+      SummerAnim_59: 5109663967022086911
+      SummerAnim_6: 5454829841317241797
+      SummerAnim_60: 8441172742106550397
+      SummerAnim_61: -4725310833439709750
+      SummerAnim_62: 5249791109644469673
+      SummerAnim_63: 630423059520274781
+      SummerAnim_64: -3679864260848283969
+      SummerAnim_65: -4763168228224443791
+      SummerAnim_66: 2994185818037480428
+      SummerAnim_67: -4421280087980225393
+      SummerAnim_68: 5551052393820931389
+      SummerAnim_69: 8005976174254832373
+      SummerAnim_7: -4344546071385298576
+      SummerAnim_70: -6677144722916177940
+      SummerAnim_71: -5879652859486234655
+      SummerAnim_72: 3246446519299800149
+      SummerAnim_73: 7028802454782042292
+      SummerAnim_74: 226818058454101822
+      SummerAnim_75: -5553373339523026464
+      SummerAnim_76: 2226356570463816275
+      SummerAnim_77: -3595405436917817359
+      SummerAnim_78: -4973758306452272741
+      SummerAnim_79: -3214032294900441426
+      SummerAnim_8: 7434127280489034444
+      SummerAnim_80: 2473307516919674971
+      SummerAnim_81: -9143071542613027654
+      SummerAnim_82: 1500536227204135174
+      SummerAnim_83: 1681541394285406217
+      SummerAnim_84: -5137003736424562000
+      SummerAnim_85: 4598385036503278234
+      SummerAnim_86: -8241950495150445633
+      SummerAnim_87: 4111898545439856603
+      SummerAnim_88: -8628285026200769809
+      SummerAnim_89: 8046266611339780033
+      SummerAnim_9: -2595593300261751315
+      SummerAnim_90: -1429103742670898062
+      SummerAnim_91: -2271708056083243814
+      SummerAnim_92: 7389884436768566471
+      SummerAnim_93: -6521091655112185220
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

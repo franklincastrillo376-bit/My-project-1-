@@ -6,10 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Chapter_Lobby.unity
+    path: Assets/Scenes/MainMenu.unity
+    guid: fa3bdbc16545a0a41873ff3d2e222bd2
+  - enabled: 1
+    path: Assets/Scenes/CH1Prologue.unity
+    guid: bee101a10adb5a945bf42c7d5ab681d7
+  - enabled: 1
+    path: Assets/Scenes/Chapter1.unity
+    guid: 42a7eb11953688b418bdee5d9ee949cd
+  - enabled: 1
+    path: Assets/Scenes/Chapter_Lobby.unity
     guid: 164658cbf6f90284dbc376590f1c3cd7
   - enabled: 1
-    path: Assets/Chapter3_Classroom.unity
+    path: Assets/Scenes/Chapter3_Classroom.unity
     guid: 7b54190e9a3999047958bd6db9daf03b
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}

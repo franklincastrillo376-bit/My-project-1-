@@ -16,6 +16,15 @@ public class DialogueManager : MonoBehaviour
     public Sprite maddyPortrait;
     public Sprite maddyGhoulPortrait;
 
+    [System.Serializable]
+    public class SpeakerPortrait
+    {
+        public string speakerName;
+        public Sprite portrait;
+    }
+
+    public SpeakerPortrait[] extraPortraits;
+
     [Tooltip("Optional unscaled typewriter speed (0 = show full line immediately).")]
     [SerializeField] private float charsPerSecond = 0f;
 
@@ -148,7 +157,18 @@ public class DialogueManager : MonoBehaviour
             bool isPost = currentData != null && currentData.name.Contains("Post");
             chosen = isPost && maddyGhoulPortrait != null ? maddyGhoulPortrait : maddyPortrait;
         }
-
+        if (chosen == null && extraPortraits != null)
+        {
+            foreach (SpeakerPortrait sp in extraPortraits)
+            {
+                if (!string.IsNullOrEmpty(sp.speakerName) &&
+                    upper.Contains(sp.speakerName.ToUpperInvariant()))
+                {
+                    chosen = sp.portrait;
+                    break;
+                }
+            }
+        }
         if (chosen != null)
         {
             portraitImage.gameObject.SetActive(true);

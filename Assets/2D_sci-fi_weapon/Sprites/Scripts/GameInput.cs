@@ -127,4 +127,13 @@ public static class GameInput
         return -1;
 #endif
     }
+    public static bool InteractPressed()
+{
+#if ENABLE_INPUT_SYSTEM
+    Keyboard kb = Keyboard.current;
+    return kb != null && kb.eKey.wasPressedThisFrame;
+#else
+    return Input.GetKeyDown(KeyCode.E);
+#endif
+}
 }

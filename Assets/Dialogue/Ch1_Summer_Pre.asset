@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf3d6d14261719d48b4d8bd8b8751995, type: 3}
+  m_Name: Ch1_Summer_Pre
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - speaker: 
+    text: A ghoul appears infront of the school.
+  - speaker: SUMMER
+    text: I tried to stop you, i really did.
+  - speaker: TSAREENA
+    text: Who are you?.
+  - speaker: SUMMER
+    text: You have cursed us all.
+  - speaker: SUMMER
+    text: Do you remember the screams?
+  - speaker: TSAREENA
+    text: What? i dont remember anything.
+  - speaker: SUMMER
+    text: I'll make you remember
