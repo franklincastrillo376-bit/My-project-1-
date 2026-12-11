@@ -128,24 +128,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.2108
+      value: -3.21
       objectReference: {fileID: 0}
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.z
@@ -369,7 +357,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289126655
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 0.88, b: 0.65, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -382,7 +370,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -519,7 +507,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -930,7 +918,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1786,7 +1774,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -2461,7 +2449,7 @@ Canvas:
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
   m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 25
+  m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -2991,18 +2979,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.8
       objectReference: {fileID: 0}
@@ -3328,7 +3304,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294960857
+    rgba: 4294967295
   m_fontColor: {r: 0.85, g: 0.9, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3341,7 +3317,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -3711,7 +3687,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4285782527
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 0.85, b: 0.45, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3724,7 +3700,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4086,7 +4062,7 @@ Transform:
   m_GameObject: {fileID: 593370488}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.24, y: -3.21, z: 0}
+  m_LocalPosition: {x: 10.2, y: -3.3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4225,7 +4201,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '[F] Shoot   [Space] Jump   [Shift] Run
+  m_text: '[F] Shoot   [Space] Jump   [Shift] Dash
 
     [B] Bag   [1-6] Weapons   [R] Reload   [H] Heal'
   m_isRightToLeft: 0
@@ -4236,7 +4212,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4293648608
+    rgba: 4294967295
   m_fontColor: {r: 0.88, g: 0.88, b: 0.92, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4249,7 +4225,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4930,7 +4906,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4283190514
+    rgba: 4294967295
   m_fontColor: {r: 0.95, g: 0.3, b: 0.3, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4943,7 +4919,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5270,7 +5246,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4287430515
+    rgba: 4294967295
   m_fontColor: {r: 0.45, g: 1, b: 0.55, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5283,7 +5259,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5352,7 +5328,6 @@ GameObject:
   - component: {fileID: 743897085}
   - component: {fileID: 743897087}
   - component: {fileID: 743897086}
-  - component: {fileID: 743897088}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -5369,8 +5344,8 @@ Transform:
   m_GameObject: {fileID: 743897084}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.6, y: -0.34, z: 0}
-  m_LocalScale: {x: 0.67475456, y: 0.6731335, z: 1.2670748}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.34, y: 0.34, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 593370496}
@@ -5388,7 +5363,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAnimation2D
   breathSpeed: 2
-  breathAmount: 0
+  breathAmount: 0.025
   walkCycleSpeed: 6.5
   walkBobHeight: 0.04
   walkTiltAngle: 2
@@ -5396,7 +5371,7 @@ MonoBehaviour:
   keepUpright: 1
   flipXWithVelocity: 1
   flipXWithParentAim: 0
-  spriteFacesLeftByDefault: 1
+  spriteFacesLeftByDefault: 0
   model3DRoot: {fileID: 0}
   externalAnimator: {fileID: 0}
   model3DRightYaw: 90
@@ -5462,7 +5437,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 2
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -452509003, guid: cb664c0f04f8dbe47800c0dc1044ff4b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 512953bce516c6743b323fb67f0e3191, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5473,28 +5448,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!95 &743897088
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 743897084}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 1942d69d0730a1d44bf86c5059cd756a, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &761811148
 GameObject:
   m_ObjectHideFlags: 0
@@ -6361,7 +6314,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.83000004, y: 0.83000004, z: 1}
+  m_LocalScale: {x: 0.65, y: 0.65, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 789051285}
@@ -6552,7 +6505,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4285782527
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 0.85, b: 0.45, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -6565,7 +6518,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -7165,8 +7118,8 @@ MonoBehaviour:
     serializedVersion: 0
     m_Bits: 1
   m_LocalBounds:
-    m_Center: {x: 0, y: -0.00000011920929, z: 0}
-    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 3
@@ -7931,7 +7884,7 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 104
-      _typelessdata: 0000b0be0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf0000e03e00000000000000bf000000bf00000000000000000000203e0000803f0000803f000000000000803f0000803f000000000000703f0000000000000000
+      _typelessdata: 0000b0be0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf0000e03e00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     m_BlendShapes:
       vertices: []
@@ -7946,7 +7899,7 @@ Sprite:
       height: 32
     textureRectOffset: {x: 0, y: 0}
     atlasRectOffset: {x: -1, y: -1}
-    settingsRaw: 64
+    settingsRaw: 3136
     uvTransform: {x: 32, y: 16, z: 32, w: 16}
     downscaleMultiplier: 1
   m_AtlasRD:
@@ -8027,7 +7980,7 @@ Sprite:
         format: 0
         dimension: 0
       m_DataSize: 104
-      _typelessdata: 0000b0be0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf0000e03e00000000000000bf000000bf00000000000000000000203e0000803f0000803f000000000000803f0000803f000000000000703f0000000000000000
+      _typelessdata: 0000b0be0000003f000000000000003f000000bf000000000000003f0000003f00000000000000bf0000e03e00000000000000bf000000bf000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
     m_Bindpose: []
     m_BlendShapes:
       vertices: []
@@ -8060,18 +8013,6 @@ PrefabInstance:
     - target: {fileID: 1060415121543130755, guid: 62e632d0db369004196b816040a67fca, type: 3}
       propertyPath: m_Name
       value: ZombieGirl
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
       objectReference: {fileID: 0}
     - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9807,24 +9748,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.2
       objectReference: {fileID: 0}
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.2138
+      value: -3.21
       objectReference: {fileID: 0}
     - target: {fileID: 62861898915153958, guid: d18fee869a9c1264291d820eebf95d79, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10373,8 +10302,8 @@ MonoBehaviour:
     serializedVersion: 0
     m_Bits: 1
   m_LocalBounds:
-    m_Center: {x: 0, y: -0.00000011920929, z: 0}
-    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 2.2
@@ -10394,10 +10323,6 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
-    - rid: 2392490265616318464
-      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
-      data:
-        m_Cache: []
     - rid: 2941785313168851067
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
@@ -10405,7 +10330,7 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: 2392490265616318464
+          rid: -2
 --- !u!1 &1677229868
 GameObject:
   m_ObjectHideFlags: 0
@@ -10490,24 +10415,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.66
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.4152
+      value: -3.42
       objectReference: {fileID: 0}
     - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10552,14 +10465,6 @@ PrefabInstance:
     - target: {fileID: 4240904591567929425, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: clampYToFloorBand
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5306567619363037207, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.15
-      objectReference: {fileID: 0}
-    - target: {fileID: 5306567619363037207, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.03
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10656,7 +10561,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -11059,18 +10964,6 @@ PrefabInstance:
       value: ZombieGirl
       objectReference: {fileID: 0}
     - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1.5
       objectReference: {fileID: 0}
@@ -11466,7 +11359,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289128191
+    rgba: 4294967295
   m_fontColor: {r: 1, g: 0.9, b: 0.65, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -11479,7 +11372,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
+  m_TextStyleHashCode: 0
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -11776,18 +11669,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
-      objectReference: {fileID: 0}
     - target: {fileID: 1984092329217605228, guid: ce4862abf97ec7943a9b2c599d644c1f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.5
@@ -12362,18 +12243,6 @@ PrefabInstance:
     - target: {fileID: 1060415121543130755, guid: 62e632d0db369004196b816040a67fca, type: 3}
       propertyPath: m_Name
       value: ZombieGirl
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1.269565
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.2386
-      objectReference: {fileID: 0}
-    - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2386
       objectReference: {fileID: 0}
     - target: {fileID: 6213603901535817990, guid: 62e632d0db369004196b816040a67fca, type: 3}
       propertyPath: m_LocalPosition.x
