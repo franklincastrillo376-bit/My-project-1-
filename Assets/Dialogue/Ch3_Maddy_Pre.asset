@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   lines:
   - speaker: 
-    text: '[Maddy''s ghoul rises behind the teacher''s desk, arms crossed, tapping a clipboard.]'
+    text: <i>Maddy's ghoul rises behind the teacher's desk, arms crossed, tapping a clipboard.<i/>
   - speaker: MADDY
     text: You're late. And you're sitting in the wrong seat. That's my seating chart.
   - speaker: TSAREENA

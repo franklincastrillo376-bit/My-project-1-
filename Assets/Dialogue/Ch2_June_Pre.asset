@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   lines:
   - speaker: 
-    text: '[The lobby lights flicker. June stands under the dead chandelier, smiling, and slowly steps forward.]'
+    text: <i>The lobby lights flicker. June stands under the dead chandelier, smiling, and slowly steps forward.</i>
   - speaker: JUNE
     text: Tsareena. Always such a late arrival. Come closer, dear. We don't want to be rude.
   - speaker: TSAREENA
@@ -26,6 +26,6 @@ MonoBehaviour:
   - speaker: JUNE
     text: Nothing you didn't owe me. Grades aren't free, you know. Neither is silence. Everyone in this building learned that eventually.
   - speaker: TSAREENA
-    text: '[gripping her weapon] Every word you say makes me want to be sick.'
+    text: <i>Gripping her weapon.</i> Every word you say makes me want to be sick.
   - speaker: JUNE
     text: And yet you're still listening. Class is in session, dear.

@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   lines:
   - speaker: MADDY
-    text: '[gasping, crumbling] All I wanted was to be listened to... and you... you stopped everyone from'
+    text: <i> Gasping, Crumbling</i> All I wanted was to be listened to... and you... you stopped everyone from

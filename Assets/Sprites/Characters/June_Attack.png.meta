@@ -1,0 +1,673 @@
+fileFormatVersion: 2
+guid: 40ac974e4cbd26844a1f999b15e7a18e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8643867670913611839
+    second: June_Attack_0
+  - first:
+      213: -672920206893437096
+    second: June_Attack_1
+  - first:
+      213: 4482616771933971626
+    second: June_Attack_2
+  - first:
+      213: -9200350844058719449
+    second: June_Attack_3
+  - first:
+      213: 4670281585888916905
+    second: June_Attack_4
+  - first:
+      213: -984441586801088911
+    second: June_Attack_5
+  - first:
+      213: 4146256635312216661
+    second: June_Attack_6
+  - first:
+      213: 8668892176825850765
+    second: June_Attack_7
+  - first:
+      213: -2724341858503914758
+    second: June_Attack_8
+  - first:
+      213: 4603889105841501497
+    second: June_Attack_9
+  - first:
+      213: -1241897047174882599
+    second: June_Attack_10
+  - first:
+      213: -7401943227663122077
+    second: June_Attack_11
+  - first:
+      213: -8228202478059359969
+    second: June_Attack_12
+  - first:
+      213: 5060600826359984482
+    second: June_Attack_13
+  - first:
+      213: -4932644727856788484
+    second: June_Attack_14
+  - first:
+      213: 3489694774582623538
+    second: June_Attack_15
+  - first:
+      213: -5074694356184723269
+    second: June_Attack_16
+  - first:
+      213: -6343952080586195335
+    second: June_Attack_17
+  - first:
+      213: 6390792941499825161
+    second: June_Attack_18
+  - first:
+      213: 7213279804168256958
+    second: June_Attack_19
+  - first:
+      213: -1107801589433102824
+    second: June_Attack_20
+  - first:
+      213: -7973081439298054194
+    second: June_Attack_21
+  - first:
+      213: 3741649546072723439
+    second: June_Attack_22
+  - first:
+      213: -4615122601705154116
+    second: June_Attack_23
+  - first:
+      213: -126963308578097903
+    second: June_Attack_24
+  - first:
+      213: 3272627585063259439
+    second: June_Attack_25
+  - first:
+      213: -113735621473910859
+    second: June_Attack_26
+  - first:
+      213: -6875722362903176304
+    second: June_Attack_27
+  - first:
+      213: 8024773811455515431
+    second: June_Attack_28
+  - first:
+      213: 5046268804196645544
+    second: June_Attack_29
+  - first:
+      213: 8361695876688542945
+    second: June_Attack_30
+  - first:
+      213: 7887573491502739426
+    second: June_Attack_31
+  - first:
+      213: -5037288565475858627
+    second: June_Attack_32
+  - first:
+      213: 5305937601419842332
+    second: June_Attack_33
+  - first:
+      213: -3253371815217569565
+    second: June_Attack_34
+  - first:
+      213: -6013846472512950567
+    second: June_Attack_35
+  - first:
+      213: 8984517937478979056
+    second: June_Attack_36
+  - first:
+      213: 6340164175285402368
+    second: June_Attack_37
+  - first:
+      213: -6067612751465754545
+    second: June_Attack_38
+  - first:
+      213: 4848932237407145342
+    second: June_Attack_39
+  - first:
+      213: -7108014940417998030
+    second: June_Attack_40
+  - first:
+      213: 3056431824460147541
+    second: June_Attack_41
+  - first:
+      213: 8141739024340152092
+    second: June_Attack_42
+  - first:
+      213: -563353090501565602
+    second: June_Attack_43
+  - first:
+      213: -1034034867217811166
+    second: June_Attack_44
+  - first:
+      213: 6911138776937553587
+    second: June_Attack_45
+  - first:
+      213: 1455858153486420781
+    second: June_Attack_46
+  - first:
+      213: -5762803037827532885
+    second: June_Attack_47
+  - first:
+      213: -2158209734199336707
+    second: June_Attack_48
+  - first:
+      213: 1094879144713578488
+    second: June_Attack_49
+  - first:
+      213: -2189050130465270858
+    second: June_Attack_50
+  - first:
+      213: -6925215217595414652
+    second: June_Attack_51
+  - first:
+      213: -5391220063917449711
+    second: June_Attack_52
+  - first:
+      213: 3686990761535961613
+    second: June_Attack_53
+  - first:
+      213: -3750690235172647767
+    second: June_Attack_54
+  - first:
+      213: 2298959432960744864
+    second: June_Attack_55
+  - first:
+      213: -8453833421229167459
+    second: June_Attack_56
+  - first:
+      213: -5477856192350058480
+    second: June_Attack_57
+  - first:
+      213: -4611695805286914093
+    second: June_Attack_58
+  - first:
+      213: -4340892866496792766
+    second: June_Attack_59
+  - first:
+      213: -8252288088965243742
+    second: June_Attack_60
+  - first:
+      213: 6318364161981110896
+    second: June_Attack_61
+  - first:
+      213: 7823933709059548684
+    second: June_Attack_62
+  - first:
+      213: -291178353813780067
+    second: June_Attack_63
+  - first:
+      213: 1229432195548464597
+    second: June_Attack_64
+  - first:
+      213: 1861137494957966031
+    second: June_Attack_65
+  - first:
+      213: -6709257541311717191
+    second: June_Attack_66
+  - first:
+      213: -2030886244355762117
+    second: June_Attack_67
+  - first:
+      213: 1099968497813376783
+    second: June_Attack_68
+  - first:
+      213: 4755510415469147185
+    second: June_Attack_69
+  - first:
+      213: -1195545628533436087
+    second: June_Attack_70
+  - first:
+      213: 7378006067066784685
+    second: June_Attack_71
+  - first:
+      213: -3179342637428143552
+    second: June_Attack_72
+  - first:
+      213: -8889908096040832131
+    second: June_Attack_73
+  - first:
+      213: -4499539348118576928
+    second: June_Attack_74
+  - first:
+      213: 4473705254563984829
+    second: June_Attack_75
+  - first:
+      213: -2097560867607350173
+    second: June_Attack_76
+  - first:
+      213: 5955389149284762330
+    second: June_Attack_77
+  - first:
+      213: -1811699476581043565
+    second: June_Attack_78
+  - first:
+      213: 5260772942226099458
+    second: June_Attack_79
+  - first:
+      213: -1830539123119470159
+    second: June_Attack_80
+  - first:
+      213: 3546162164431220118
+    second: June_Attack_81
+  - first:
+      213: 5264890596626218560
+    second: June_Attack_82
+  - first:
+      213: 7713033614977464047
+    second: June_Attack_83
+  - first:
+      213: -7008256078253170755
+    second: June_Attack_84
+  - first:
+      213: 9158932881006497101
+    second: June_Attack_85
+  - first:
+      213: 6756784584387717439
+    second: June_Attack_86
+  - first:
+      213: 1916419931622840570
+    second: June_Attack_87
+  - first:
+      213: 2995072279196063367
+    second: June_Attack_88
+  - first:
+      213: -5622321253910931170
+    second: June_Attack_89
+  - first:
+      213: -5248090433662857229
+    second: June_Attack_90
+  - first:
+      213: 4593558228614976519
+    second: June_Attack_91
+  - first:
+      213: 423895815708974699
+    second: June_Attack_92
+  - first:
+      213: 4693568129228946578
+    second: June_Attack_93
+  - first:
+      213: 2291307219076272518
+    second: June_Attack_94
+  - first:
+      213: -2138251466056944332
+    second: June_Attack_95
+  - first:
+      213: 7419841849614626434
+    second: June_Attack_96
+  - first:
+      213: 1064613949139613165
+    second: June_Attack_97
+  - first:
+      213: -2689085865923135082
+    second: June_Attack_98
+  - first:
+      213: 6617921619259222610
+    second: June_Attack_99
+  - first:
+      213: -8711132992437996927
+    second: June_Attack_100
+  - first:
+      213: 4343312566193973105
+    second: June_Attack_101
+  - first:
+      213: -2825245605157309566
+    second: June_Attack_102
+  - first:
+      213: 2893157202379078070
+    second: June_Attack_103
+  - first:
+      213: -2176472917885195907
+    second: June_Attack_104
+  - first:
+      213: -2660098724413535568
+    second: June_Attack_105
+  - first:
+      213: -4165695495371414263
+    second: June_Attack_106
+  - first:
+      213: 6468778058221673877
+    second: June_Attack_107
+  - first:
+      213: -6669639425826920369
+    second: June_Attack_108
+  - first:
+      213: 6700515481232486072
+    second: June_Attack_109
+  - first:
+      213: 395481395969094285
+    second: June_Attack_110
+  - first:
+      213: 5126336358196403048
+    second: June_Attack_111
+  - first:
+      213: -822889707192135316
+    second: June_Attack_112
+  - first:
+      213: -6042750847267157403
+    second: June_Attack_113
+  - first:
+      213: 749814270239087707
+    second: June_Attack_114
+  - first:
+      213: -8542629830472343579
+    second: June_Attack_115
+  - first:
+      213: -4867964064618081864
+    second: June_Attack_116
+  - first:
+      213: 761404251887596610
+    second: June_Attack_117
+  - first:
+      213: -8625839822979362853
+    second: June_Attack_118
+  - first:
+      213: 5642466623633964699
+    second: June_Attack_119
+  - first:
+      213: -5779359552560958902
+    second: June_Attack_120
+  - first:
+      213: -5825913847875181872
+    second: June_Attack_121
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: June_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38f94a79df25f770800000000000000
+      internalID: 8643867670913611839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f2fe913ae49a6f0800000000000000
+      internalID: -672920206893437096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa425534434753e30800000000000000
+      internalID: 4482616771933971626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b2ae227a9c15080800000000000000
+      internalID: -9200350844058719449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5f4ffab5c20d040800000000000000
+      internalID: 4670281585888916905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1766994b79f8652f0800000000000000
+      internalID: -984441586801088911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a146721767a8930800000000000000
+      internalID: 4146256635312216661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: June_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b1edb41871e4870800000000000000
+      internalID: 8668892176825850765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 309e3ba1182a779479138d7dd95df79c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":384.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      June_Attack_0: 8643867670913611839
+      June_Attack_1: -672920206893437096
+      June_Attack_2: 4482616771933971626
+      June_Attack_3: -9200350844058719449
+      June_Attack_4: 4670281585888916905
+      June_Attack_5: -984441586801088911
+      June_Attack_6: 4146256635312216661
+      June_Attack_7: 8668892176825850765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

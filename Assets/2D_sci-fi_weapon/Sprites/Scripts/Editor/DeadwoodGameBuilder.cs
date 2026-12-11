@@ -50,7 +50,7 @@ public static class DeadwoodGameBuilder
     private const string SniperSpritePath = "Assets/2D_sci-fi_weapon/Sprites/blue/blaster_blue.png";
     private const string SniperBulletPath = "Assets/2D_sci-fi_weapon/Sprites/purple/ammo_purple.png";
 
-    private const string MedkitSpritePath = "Assets/2D_sci-fi_weapon/Sprites/green/med_green.png";
+    private const string MedkitSpritePath = "Assets/Sprites/HealthPotion.png";
     private const string BombSpritePath = "Assets/2D_sci-fi_weapon/Sprites/red/grenade_red.png";
 
     private const string BulletPrefabPath = "Assets/Prefabs/Bullet.prefab";
@@ -95,6 +95,10 @@ public static class DeadwoodGameBuilder
         Sprite lobbyBgSprite = AssetDatabase.LoadAssetAtPath<Sprite>(LobbyBgPath);
         Sprite classroomBgSprite = AssetDatabase.LoadAssetAtPath<Sprite>(ClassroomBgPath);
         Sprite medkitSprite = AssetDatabase.LoadAssetAtPath<Sprite>(MedkitSpritePath);
+        if (medkitSprite == null)
+        {
+            Debug.LogError($"Medkit sprite not found at '{MedkitSpritePath}'. Asset type there: {AssetDatabase.GetMainAssetTypeAtPath(MedkitSpritePath)}");
+        }
         Sprite bombSprite = AssetDatabase.LoadAssetAtPath<Sprite>(BombSpritePath);
 
         Sprite chairSprite = AssetDatabase.LoadAssetAtPath<Sprite>(SchoolChairPath);

@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueData
   lines:
   - speaker: JUNE
-    text: '[on her knees, smile cracking] You think you were the only victim in this school? You were just the only one who made it... loud.'
+    text: <i>On her knees, smile cracking.</i> You think you were the only victim in this school? You were just the only one who made it... loud.
